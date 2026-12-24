@@ -2,6 +2,8 @@
 
 Site de documentação em Next.js e MDX com guias, índice de seções, notas em React e links para editar o conteúdo no GitHub.
 
+![Guia em MDX com navegação lateral, índice de seções e uma nota em React](preview.png)
+
 Com Node.js 20.9+ e pnpm:
 
 ```sh
